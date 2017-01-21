@@ -1,4 +1,3 @@
-# Setting up remote access to Linux PC
 1. Ensure Visual Studio 15 is installed
 2. Install the Linux extension: https://marketplace.visualstudio.com/items?itemName=VisualCPPTeam.VisualCforLinuxDevelopment
 3. Configure remote connection in VS by going to Debug > Options > Cross Platform > Connection Manager. Set up with the same settings as putty (Hostname & port #). Don’t forget to choose the SSH key if necessary.
