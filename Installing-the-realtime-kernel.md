@@ -16,7 +16,6 @@
 * After following the last few steps (verify, install, reboot) select Ubuntu advance options (or something like that) with grub on the next boot. System will boot the chosen OS. After boot, notice `SMP PREEMPT RT`:
 ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/Cams-Branch/Resources/Wiki_Images/RT-1.png)
  
-Note SMP PREEMPT RT
 * Edit the grub config so the machine boots automatically to the RT kernel:
   * `sudo pico /etc/default/grub`
   * Edit the highlighted line: 
