@@ -1,1 +1,1 @@
-![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/Hardware.png)
+SIT302-CAN_Gate wiki
