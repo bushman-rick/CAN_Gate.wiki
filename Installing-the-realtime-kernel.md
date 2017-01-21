@@ -1,5 +1,3 @@
-# Install the realtime kernel  
-
 * For reference: https://wiki.ubuntu.com/RealTime
 
 * For this install, follow: https://web.archive.org/web/20170121031345/https://ubuntuforums.org/showthread.php?t=2273355 
