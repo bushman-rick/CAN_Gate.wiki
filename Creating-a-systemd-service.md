@@ -1,4 +1,4 @@
-In order to run the infotainment prototype on boot and to monitor the service all that needs to be done is download the infotainment.service script and check that it points to the correct directory and filename on your system ExecStart. In this case the systemd script points to /srv/Infotainment/Infotainment.out
+In order to run the infotainment prototype on boot and to monitor the service all that needs to be done is download the infotainment.service script and place it in the /etc/systemd/system directory. Check that it points to the correct directory and filename on your system in ExecStart. In this case the systemd script points to /srv/Infotainment/Infotainment.out
 
 ![systemd service](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/Simon's-Branch/Resources/Wiki_Images/systemdservice.png)
 
