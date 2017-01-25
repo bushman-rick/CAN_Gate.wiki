@@ -4,12 +4,16 @@ In order to run the infotainment prototype on boot and to monitor the service al
 
 The next step is to run the commands:
 
+```
 sudo systemctl enable infotainment.service
 sudo systemctl start infotainment.service
+```
 
 From there it is possible to observe that the service is running with the command:
 
+```
 sudo service infotainment status
+```
 
 ![systemd running](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/Simon's-Branch/Resources/Wiki_Images/systemdrunning.png)
 
@@ -17,7 +21,9 @@ sudo service infotainment status
 
 To disable the infotainment.service all that needs to be done is run these commands:
 
+```
 sudo systemctl stop infotainment.service
 sudo systemctl disable infotainment.service
+```
 
 For further information and troubleshooting consult systemd man pages
