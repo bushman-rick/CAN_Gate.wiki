@@ -2,7 +2,7 @@
 2. Install the Linux extension: https://marketplace.visualstudio.com/items?itemName=VisualCPPTeam.VisualCforLinuxDevelopment
 3. Configure remote connection in VS by going to Debug > Options > Cross Platform > Connection Manager. Set up with the same settings as putty (Hostname & port #). Don’t forget to choose the SSH key if necessary:
  ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/VS_add_connection.PNG)
- *The key can be found in the keepass file under SIT302-CAN_Gate/Resources/Keys/netbook.kdbx, as an attachment to the 'netbook login' entry
+ * The key can be found in the keepass file under SIT302-CAN_Gate/Resources/Keys/netbook.kdbx, as an attachment to the 'netbook login' entry. A password to the keepass file can be distributed upon request.
 4. Start a new project from templates. Look for something like Other Languages > Visual C++> Cross Platform > Linux (the menus might have a slight different composition). Select Console Application. Should look similar to this:
  ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/Remote_access-1.png)
 
