@@ -14,11 +14,11 @@
 * `make –j3` Takes a while. Leave it to run overnight.
 
 * After following the last few steps (verify, install, reboot) select Ubuntu advance options (or something like that) with grub on the next boot. System will boot the chosen OS. After boot, notice `SMP PREEMPT RT`:
-![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/Cams-Branch/Resources/Wiki_Images/RT-1.png)
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/RT-1.png)
  
 * Edit the grub config so the machine boots automatically to the RT kernel:
   * `sudo pico /etc/default/grub`
   * Edit the highlighted line: 
 
- ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/Cams-Branch/Resources/Wiki_Images/RT-2.png)
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/RT-2.png)
   * Save changes and update grub: `sudo update-grub`
