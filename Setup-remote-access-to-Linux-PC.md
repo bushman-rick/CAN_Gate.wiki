@@ -24,7 +24,7 @@
     * Disable password logon
         * On remote Linux PC, execute command `sudo pico /etc/ssh/sshd_config`
         * Make the following edit:
- ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/Cams-Branch/Resources/Wiki_Images/Remote_access-3.png) 
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/Remote_access-3.png) 
 
     * Save then restart ssh service with `sudo service ssh restart`
     * To test: Load the original session (with no ssh key). You should not be able to connect. 
