@@ -11,3 +11,10 @@ The Linux PC for the test bed should only need basic security rules applied. Tak
 ```
 
 All of these rules should be sufficient for securing the Linux device. It is also highly recommended that this test bed is only operational in an isolated network. There is no real need for internet connectivity, therefore it is the recommendations of the creators that it is not connected at all.
+
+More resources on securing Linux can be found:
+
+```
+https://wiki.ubuntu.com/BasicSecurity
+https://wiki.archlinux.org/index.php/Security
+```
