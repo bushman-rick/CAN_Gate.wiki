@@ -26,7 +26,29 @@ Getting the target PC pre-requests installed will vary from system to system dep
 
   Please see the screenshots below for all selected packages to install.
 
-  **[insert screen shots]**
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(3).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(4).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(6).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(7).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(8).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(9).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(10).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(11).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(12).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(13).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(14).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(15).png)
 
   **Important**, when presented with the **Activate Your Products** screen pictured below, select _"I am not the end user. Defer activation until product launch"_. Failure to do so we force the installation to present an activation screen for every package installed, making the installation process long and tedious! (If not selected, the 30 package installed discussed here could take a whole day and require user interaction every 10-15min). (a complete sequence of screen shoots can be found in appendix ?x?) Even with this option checked, it may still take a few hours to install all the packages but it can be left unattended.
 
