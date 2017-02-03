@@ -50,37 +50,76 @@ Getting the target PC pre-requests installed will vary from system to system dep
 
  ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(15).png)
 
-  **Important**, when presented with the **Activate Your Products** screen pictured below, select _"I am not the end user. Defer activation until product launch"_. Failure to do so we force the installation to present an activation screen for every package installed, making the installation process long and tedious! (If not selected, the 30 package installed discussed here could take a whole day and require user interaction every 10-15min). (a complete sequence of screen shoots can be found in appendix ?x?) Even with this option checked, it may still take a few hours to install all the packages but it can be left unattended.
+  **Important**, when presented with the **Activate Your Products** screen pictured below, select _"I am not the end user. Defer activation until product launch"_. Failure to do so we force the installation to present an activation screen for every package installed, making the installation process long and tedious! (If not selected, the 30 package installed discussed here could take a whole day and require user interaction every 10-15min).  Even with this option checked, it may still take a few hours to install all the packages but it can be left unattended.
 
-  **[insert screen shots]**
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(21).png)
 
 4. After installation of the _Software Platform Bundle_ and a system restart, _Windows Firewall_ will prompt for permission for various NI packages to communicate with the network, check both Private networks and Public networks options and click the _**Allow access**_ button.
 
- **[insert screen shots]**
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(43).png)
 
-5. Follow the instruction on screen and install the update pictured below. (a complete sequence of screen shoots can be found in appendix ?x?)
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(44).png)
 
-**[insert screen shots]** 
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(45).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(46).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(47).png)
+
+5. Follow the instruction on screen and install the update pictured below. 
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(48).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(49).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(50).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(51).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(52).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(53).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(54).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(55).png)
+
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(56).png)
 
 From this point LabVIEW can be started and the user will be prompted to Activate Products
 
-**[insert screen shots]**
+ ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(57).png)
 
 
 With the _NI Software Platform Bundle_ successfully installed and updated, the following packages were downloaded and installed:
 
 * Microsoft .NET Framework 4.6.2
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(1).png)
 
 * NI XNET 15.0
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(2).png)
+
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(3).png)
+
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(4).png)
+
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(5).png)
 
 * NI-CAN 15.0
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(6).png)
+
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(7).png)
+
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(8).png)
+
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(9).png)
 
 * PXI Platform Services 15.1
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(10).png)
+
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(11).png)
+
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/PostInstall%20(12).png)
 
 **Note:** NI XNET 15.0 is installed with the _NI Software Platform Bundle_ but the standalone installation was required to get the system working for reasons that at time of writing were still unclear.
 
-**(See screenshots for options selected during installation.)**
-
-**(a complete sequence of screenshots can be found in appendix ?x?)**
-
-**[insert screen shots]**
