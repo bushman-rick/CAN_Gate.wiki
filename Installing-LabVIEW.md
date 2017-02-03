@@ -16,7 +16,7 @@ Getting the target PC pre-requests installed will vary from system to system dep
 
     * Microsoft .NET Framework 4.5.2
 
-  With all Windows updated and the .NET framework installed, installation of the LabVIEW and other National Instruments (NI) software can commence.
+  With Windows updated and the .NET framework installed, installation of the LabVIEW and other National Instruments (NI) software can commence.
 
 3. Most of the software can be installed from the [_NI Software Platform Bundle Spring 2016_](http://www.ni.com/product-documentation/52984/en/) USB (pictured below).
 
