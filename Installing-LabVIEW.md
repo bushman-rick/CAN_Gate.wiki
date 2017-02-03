@@ -20,6 +20,8 @@ Getting the target PC pre-requests installed will vary from system to system dep
 
 3. Most of the software can be installed from the [_NI Software Platform Bundle Spring 2016_](http://www.ni.com/product-documentation/52984/en/) USB (pictured below).
 
+![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/LabVIEW%20install/LabVIEW%20(1).png)
+
   **Warning:** _There are a lot of NI software packages available, over 30 were installed in the system used for this guide. Many of the NI packages are_ **incompatible** _with packages of different major version numbers. The simulation environment is built on LabVIEW 2015 SP1 (32-bit) and version 15.x.x packages, it is important that all installed packages are version 15.x.x or the simulation may not build or run._
 
   Please see the screenshots below for all selected packages to install.
