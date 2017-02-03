@@ -2,7 +2,7 @@ For the sake of avoiding the expiration of a signed APK it was decided to not si
 
 ```
 1. Enable Settings -> Application -> Unknown sources (Allow installation of apps from unknown sources)
-2. copy the APK to your device
+2. Copy the APK to your device
 3. Browse with a file manager (either inbuilt or downloaded) and tap on the APK
 4. Select Open/Install
 ```
