@@ -1,4 +1,6 @@
-The following VI's are located in the **_...SIT302-CAN_Gate/.../NI-VIs/Single 20VCU-ECU-Gateway MODEL/_** folder
+The following VI's are located in the folder:
+**_...SIT302-CAN_Gate/.../NI-VIs/Single 20VCU-ECU-Gateway MODEL/_** 
+
 
 Basic (FPGA) CAN Engine.vi
 * This VI drives the CAN bus and is used by other VI's to send and receive messages on the bus.
