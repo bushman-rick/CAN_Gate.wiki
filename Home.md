@@ -7,9 +7,7 @@ To achieve this goal, National Instruments scientific computing equipment has be
 Below is link to the [video](https://youtu.be/qm80H3sVYnE) walkthrough of the project.
 * https://youtu.be/qm80H3sVYnE
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=qm80H3sVYnE
-" target="_blank"><img src="http://img.youtube.com/vi/qm80H3sVYnE/0.jpg" 
-alt="Video Walkthough" width="240" height="180" border="10" /></a>
+
 
 
 
