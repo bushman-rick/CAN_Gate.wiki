@@ -5,6 +5,9 @@ This work is a part of a vehicle security investigation to produce a suitable te
 To achieve this goal, National Instruments scientific computing equipment has been chosen as the primary hardware platform. This provides an extremely flexible environment in which functionality of each node is modelled with LabVIEW software and will run on a mixture of FPGA devices and/or a real time operating system. The setup will consist of two physical headless computing devices (CAN nodes), connected to a CAN bus and will run in real time. LabVIEW models are loaded and monitored over Ethernet via a Supervisory PC.  This will provide the initial two nodes to send and receive CAN data to and from each other over the CAN bus. This project will add a third node that simulates the same type of connectivity as today’s Infotainment systems present in modern vehicles. 
 
 Below is link to the [video](https://youtu.be/qm80H3sVYnE) walkthrough of the project.
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/qm80H3sVYnE/0.jpg)](http://www.youtube.com/watch?v=qm80H3sVYnE)
+
 https://youtu.be/qm80H3sVYnE
 
 ![](https://github.com/bushman-rick/SIT302-CAN_Gate/blob/master/Resources/Wiki_Images/Hardware.png)
