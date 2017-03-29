@@ -1,1 +1,3 @@
 To start the simulation/test-bed....
+
+![Equipment](https://github.com/bushman-rick/CAN_Gate/blob/master/Resources/Wiki_Images/TestBed.jpg)
